@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Klara Quest is a study planner with task rewards, skill progression, and crafting.">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>Klara Quest · Study Planner</title>
+  <link rel="stylesheet" href="quest.css">
+  <script defer src="quest.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#quest-content">Skip to the planner</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="./" aria-label="Klara Quest home"><span class="brand-mark" aria-hidden="true">✦</span> Klara Quest</a>
+      <nav class="apps" aria-label="Apps">
+        <a aria-current="page" href="./">Quest</a>
+        <a href="piano.html">Piano Journey</a>
+        <a href="german.html">German Castle</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="quest-content">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="date-label" id="today-label"></p>
+        <h1 id="page-title">Study planner</h1>
+        <p class="lede">Make a daily plan, build skills, and craft items from the treasures you earn.</p>
+      </div>
+      <div class="stats" id="stats" aria-label="Your progress"></div>
+    </section>
+    <nav class="sections" aria-label="Quest sections">
+      <a href="#plan" data-panel="plan">Today's plan</a>
+      <a href="#tasks" data-panel="tasks">Task list</a>
+      <a href="#skills" data-panel="skills">Attributes</a>
+      <a href="#workshop" data-panel="workshop">Workshop</a>
+    </nav>
+    <section id="panel" aria-label="Quest details"></section>
+    <footer>
+      <span>Demo progress is saved in this browser.</span>
+      <button type="button" class="quiet" data-action="reset">Reset demo</button>
+    </footer>
+  </main>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <div id="confettiContainer" aria-hidden="true"></div>
+</body>
+</html>
